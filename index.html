@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h2>login</h2>
+    <form action="register.php" method="get">
+        <div>
+        <label for="nome">nome:</label>
+        <input type="text" name="nome" />
+        <label for="password">senha</label>
+        <input type="password"  name="password" />
+        </div> 
+        <!---area select-->
+        <div>
+            <label for="job"></label>
+            <select name="job">
+                <option value="programador">programador</option>
+                <option value="devops">devOps</option>
+                <option value="fullstack">fullstack</option>
+            </select>
+        </div>
+
+        <!---atributo selected, ja deixa marcado-->
+         <div>
+            <label for="contrato">voce aceita  os termos ?</label>
+            <select name="contrato">
+                <option value="sim">sim</option>
+                <option value="nao"selected>nao</option>
+            </select>
+        </div>
+        <!---selecionando varios elementos com o multiple-->
+        <div>
+            <label for="itens">escolha o seu</label>
+            <select name="itens" multiple>
+                <option value="banana">banana</option>
+                <option value="arroz">arroz</option>
+                <option value="feijao">feijao</option>
+                <option value="manga">manga</option>
+                <option value="laranja">laraja</option>
+                <option value="maça">maça</option>
+            </select>
+        </div>
+
+        <!----usando o textarea para usuario deixar comentario-->
+        <div>
+            <label for="coment">deixe seu comentario :D</label>
+            <textarea name="coment"></textarea>
+        </div>
+        <!---- fieldsete legend . mas nao sao mutio usado,pqq usamos o css. mas serve para inputs que tenham msm sentido tipo nome e sobre nome uma coisa liga a outra---->
+        <div>
+           <fieldset>
+             <legend>preencha suas informaçoes:</legend>
+            <label for="firtsname">nome</label>
+            <input type="text" name="firtsname">
+            <label for="lastname">sobrenome</label>
+            <input type="text" name="lastname">
+           </fieldset>
+        </div>
+
+        <!-----data list, tem que linkar o list do id se nao, nao funciona--->
+
+    <div>
+        <label for="sabor">escolha o sabor:</label>
+        <input type="text" list="sabores" name="sabor">
+
+        <datalist id="sabores">
+            <option value="manga"></option>
+            <option value="laranja"></option>
+            <option value="morango"></option>
+            <option value="chocolate"></option>
+        </datalist>
+    </div>
+
+    <!----radio buttom, insere uma lugar para esscolherr algo uma bolinha tipo, secionado-->
+<div>
+    <label for="car_model">escolha o modelo do seu carro</label>
+    <div class="radio">
+        <input type="radio" value="BMW" name="car_model">
+        <label for="BMW">BMW</label>
+    </div>
+    <div class="radio">
+        <input type="radio" value="fusca" name="car_model">
+        <label for="fusca">fusca 91</label>
+    </div>
+    <div class="radio">
+        <input type="radio" value="corsa" name="car_model">
+        <label for="corsa">corsa</label>
+    </div>
+
+    <!---checkbox ele usass epara escolher um ou mais selecao, e tbm desmarca uma selecao selecionada.no value tem que se colocar colchetes -->
+    <div>
+        <label for="options">escolha seus carros</label>
+        <div class="radio">
+            <input type="checkbox" name="options[]" value="coxinha">
+            <label for="coxinha">coxinha</label>
+        </div>
+        
+        <div>
+        <label for="options">escolha seus carros</label>
+        <div class="radio">
+            <input type="checkbox" name="options[]" value="pastel">
+            <label for="pastel">pastel</label>
+        </div>
+        
+        <div>
+        <label for="options">escolha seus carros</label>
+        <div class="radio">
+            <input type="checkbox" name="options[]" value="suco_caju">
+            <label for="suco_caju">suco de caju</label>
+        </div>
+        
+        <div>
+        <label for="options">escolha seus carros</label>
+        <div class="radio">
+            <input type="checkbox" name="options[]" value="seuco_manga">
+            <label for="suco_manga">suco de manga</label>
+        </div>
+
+    </div>
+</div>
+    <!---datas/calendarios-->
+    <div>
+        <label for="aniversario">feliz aniversario</label>
+        <input type="date" name="aniversario">
+    </div>
+
+    <!---envio de arquivos, pode ser pdf,fotos, docs. direto para servidor o type È o FILE--->
+    <div>
+        <label for="img">insire sua imagem</label>
+        <input type="file" name="img">
+    </div>
+                        <!---input de nummeros-->
+    <label for="salary">qual e o seu salarrio</label>
+    <input type="number" name="salary">
+
+        <!----imputs para email-->
+        <div>
+            <label for="email">qual o seu email:</label>
+            <input type="email" name="email">
+        </div>
+
+        <!---atributo value, a gente pode deixar peenchido como se ususario tivesse marcado. e mais pra um coisa padrao-->
+        <div>
+            <label for="value">digite sua cidade</label>
+            <input type="value" value="carius" name="value">
+        </div>
+        <!---input DISABLED serve para bloquer uma INPUT para que o usuario nao digite-->
+        <div>
+            <P>duvido preencher a barra embaixo: </P>
+            <input type="text" disabled value="nao consegue né">
+        </div>
+                <!---atributo PLACEHOLDER  server para deixar no input uma mensagem de orientaçao ajudando a poreencher para usuario-->
+                <div>
+                <label for="serviço">no que atrabalha atualmente</label>
+                <input type="text"  name="serviço" placeholder="qual seu cargo atualmente?">
+                </div>
+                <!----o atributo REQUIRED da o obrigatoriedade de que usurario prrenchar aquele input-->
+                <div>
+                    <label for="nome">qual o seu nome</label>
+                    <input type="text" name="nome" placeholder="digite seu nome" required>
+                </div>
+                      <!---envio de formulario-->
+            <input type="submit" value="enviar" >
+    <!-----limpar os campos escritos usasse oo reset---->
+        <input type="reset" value="limpar" />
+    </form>
+</body>
+</html>
